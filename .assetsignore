@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.env.local
+README.md
+scripts
+dist
+_site
+data/overrides.json

@@ -1,0 +1,6 @@
+_site/
+dist/
+__pycache__/
+*.pyc
+.env.local
+data/.gsheets_batch_tmp.json

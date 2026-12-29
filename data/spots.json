@@ -1,0 +1,1626 @@
+{
+  "meta": {
+    "title": "雪国抄｜YUKIGUNI ATLAS — 列島雪見三十六景",
+    "version": "2026.12",
+    "spot_count": 36,
+    "corridor_count": 5,
+    "snow_tiers": [
+      {
+        "code": "fresh_peak",
+        "label": "新雪・掛枝見頃",
+        "short": "新雪見頃",
+        "desc": "底雪丰厚且过去 24h 有蓬松新雪落下，树梢屋檐皆挂满白雪。"
+      },
+      {
+        "code": "clear_silver",
+        "label": "晴雪・銀世界",
+        "short": "晴雪銀界",
+        "desc": "积雪稳固且晴稳通透，铁道准点率极高，最适合临窗观雪。"
+      },
+      {
+        "code": "morning_frost",
+        "label": "明朝・雪化粧予報",
+        "short": "明朝雪化粧",
+        "desc": "古都淡雪专属窗口，今夜低温落雪，须在次日清晨融化前抵达。"
+      },
+      {
+        "code": "thin_thaw",
+        "label": "淡雪・残雪注意",
+        "short": "淡雪残雪",
+        "desc": "当前无积雪或处于融雪期，建议启动穿隧追雪 B 计划。"
+      },
+      {
+        "code": "blizzard_alert",
+        "label": "吹雪・鉄道運休警戒",
+        "short": "吹雪警戒",
+        "desc": "6 小时急降雪或强风预警，请改选同圈市内消雪平路备选。"
+      }
+    ]
+  },
+  "spots": [
+    {
+      "id": "yukiguni-01",
+      "order": 1,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "滋贺湖北 · 余吴湖镜面雪岸",
+      "name_ja": "余呉湖（鏡湖の雪景）",
+      "tategaki_title": "鏡湖の雪、朝凪の岸",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 35.5244,
+        "lng": 136.1983
+      },
+      "elevation_m": 132,
+      "amedas_snow_id": "60026",
+      "amedas_weather_id": "60051",
+      "amedas_label": "柳ケ瀬・余呉 (202m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "JR 北陆本线「余吴站」出站步行 5 分钟即达湖岸",
+      "walkability": "flat_cleared",
+      "footwear_note": "100% 平缓环湖乡道，普通防水冬靴可走",
+      "best_light_window": "07:30–09:30 无风镜面倒影 · 16:00–16:45 湖蓝薄暮",
+      "narrative": [
+        "四面低山围合出一方几乎没有风浪的「镜湖」。每逢寒流掠过日本海，北陆本线穿过几座短短的山洞，湖岸芦苇与松枝便瞬间披上素白，降雪概率是京都市区的五倍，却极少有大巴团打扰。",
+        "沿湖堤缓缓步行，远处羽衣传说里的柳梢轻轻垂向水面，水墨倒影里只有火车偶尔驶过的回声。冷风吹过半小时，转头就能走进湖边热气腾腾的乡土食堂。"
+      ],
+      "warm_shelter": {
+        "name": "レストラン余呉湖（文右衛門）",
+        "category": "臨水原木珈琲",
+        "distance_label": "湖岸步行约 6 分钟",
+        "description": "全年营业的湖畔老铺，临窗正对镜面雪湖吃一锅滚烫的近江鸭锅；周末也可探访古民家「cafe とちの木」，或南下一站去木之本老街「つるやカフェ」吃现烤圆食パン配手冲。",
+        "pitfall_warning": null
+      },
+      "plan_b": {
+        "label": "湖西線強風備案",
+        "condition": "遇湖西强风或想继续向北探雪时",
+        "target_spot_id": "yukiguni-14",
+        "action_text": "继续乘北陆本线接新干线北上「#14 金泽长町武家屋敷」，融雪水渠平路稳妥观雪。"
+      },
+      "image": "./assets/spots/yukiguni-01.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-02",
+      "order": 2,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "滋贺高岛 · 牧野水杉并木雪道",
+      "name_ja": "メタセコイア並木",
+      "tategaki_title": "水杉の回廊、白田の風",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 35.4795,
+        "lng": 136.0354
+      },
+      "elevation_m": 118,
+      "amedas_snow_id": "60051",
+      "amedas_weather_id": "60051",
+      "amedas_label": "高島今津",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "JR 湖西线「牧野站」转乘社区巴士约 6 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "2.4km 笔直平缓田间道路，防水防滑短靴即可",
+      "best_light_window": "08:30–10:30 晨曦斜穿杉林 · 15:30–16:30 雪原逆光",
+      "narrative": [
+        "约五百株水杉在笔直的县道两侧列队延展 2.4 公里，冬日枝叶落尽后，深褐色的树干与枝梢白雪在开阔农田间勾勒出极富节奏感的几何透视，远方赤坂山脊一览无余。",
+        "两侧田埂毫无遮挡，风吹雪粒时视野通透如北国画片。只需沿着人行步道慢慢走一段，再退进大窗餐厅看整条杉道在热气后静静延伸。"
+      ],
+      "warm_shelter": {
+        "name": "なみ木食堂 ツバメ",
+        "category": "臨水原木珈琲",
+        "distance_label": "并木道中段步行 2 分钟",
+        "description": "冬季照常营业，挑高木梁与宽幅窗景正对雪杉列队，供应近江在地食材热定食与温热焙茶，避风暖席充裕。",
+        "pitfall_warning": "冬季排雷：隔壁网红「並木カフェ メタセコイア」每年 12 月底至初春冬季休业，切勿跑空。"
+      },
+      "plan_b": {
+        "label": "明朝無雪 / 強風 B 計画",
+        "condition": "湖西线强风延误或牧野积雪偏薄时",
+        "target_spot_id": "yukiguni-01",
+        "action_text": "改走北陆本线直达「#01 余吴湖镜面雪岸」，海拔更高且四面挡风、雪景更稳。"
+      },
+      "image": "./assets/spots/yukiguni-02.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-03",
+      "order": 3,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "京都洛北 · 大原宝泉院盘桓园",
+      "name_ja": "大原 宝泉院（額縁雪竹庭）",
+      "tategaki_title": "額縁の雪松、抹茶の香",
+      "positioning": "平替",
+      "replaces_hotspot": "贵船神社结冰拥挤窄石阶",
+      "coords": {
+        "lat": 35.1197,
+        "lng": 135.8361
+      },
+      "elevation_m": 285,
+      "amedas_snow_id": "61286",
+      "amedas_weather_id": "61286",
+      "amedas_label": "京都洛北",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "京都站 / 出町柳乘京都巴士「大原站」，沿吕川平缓微坡步行可达",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "溪畔石板参道微坡少台阶，注意阴面防滑",
+      "best_light_window": "09:00–11:00 雪后初晴散射光 · 14:30–16:00 书院静谧时段",
+      "narrative": [
+        "同样在洛北山谷，每逢降雪，贵船狭窄石阶往往结冰排队逾一小时且无处取暖；而大原盆地气温更低、雪期更久，沿吕川溪声走进参道尽头的宝泉院，清静得能听见竹梢落雪。",
+        "脱鞋坐上铺着榻榻米的幽深书院，檐柱将树龄七百年的五叶松与苍翠雪竹裁切成 270 度「额缘画框」，庭前水琴窟在融雪声里传出清越回响。"
+      ],
+      "warm_shelter": {
+        "name": "宝泉院 书院榻榻米暖席",
+        "category": "古刹熱茶湯豆腐",
+        "distance_label": "境内 0 米（景点本身即暖屋）",
+        "description": "门票自带一碗现点热抹茶与肉桂和果子。静坐廊前暖席，双手捧碗隔柱望雪，彻底告别户外冻手罚站。",
+        "pitfall_warning": "洛北融雪较慢但山风偏冷，书院室内建议穿厚袜子保暖。"
+      },
+      "plan_b": {
+        "label": "暖冬無雪 B 計画",
+        "condition": "京都市区与大原清晨未见积雪时",
+        "target_spot_id": "yukiguni-02",
+        "action_text": "无需换酒店，乘 JR 湖西线 45 分钟北上越岭至「#02 牧野水杉并木雪道」。"
+      },
+      "image": "./assets/spots/yukiguni-03.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-04",
+      "order": 4,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "京都衣笠 · 龙安寺镜容池与石庭",
+      "name_ja": "龍安寺（鏡容池と石庭の雪）",
+      "tategaki_title": "鏡容池畔、白砂の静寂",
+      "positioning": "平替",
+      "replaces_hotspot": "金阁寺清晨人海挤推罚站",
+      "coords": {
+        "lat": 35.0345,
+        "lng": 135.7183
+      },
+      "elevation_m": 88,
+      "amedas_snow_id": "61286",
+      "amedas_weather_id": "61286",
+      "amedas_label": "京都衣笠",
+      "transit_tier": "rail_direct",
+      "transit_note": "京福电铁北野线「龙安寺站」步行 7 分钟，距金阁寺仅 15 分钟平路",
+      "walkability": "flat_cleared",
+      "footwear_note": "镜容池环湖步道全平缓，普通防滑冬靴即可",
+      "best_light_window": "08:30–09:30 雪妆融化前黄金一小时",
+      "narrative": [
+        "雪后京都人人挤向金阁寺抢一张远景机位，往西不过一刻钟平路的龙安寺却保有截然不同的从容。外围镜容池畔铺满平缓雪径，枯荷、松影与远山淡雪静静沉入水面。",
+        "方丈前著名的十五石枯山水被新雪轻覆，瓦檐黑线与白砂雪纹只剩极简的灰白层次，像一幅尚未干透的古画。"
+      ],
+      "warm_shelter": {
+        "name": "塔头 西源院（七草汤豆腐）",
+        "category": "古刹熱茶湯豆腐",
+        "distance_label": "镜容池畔步行 2 分钟",
+        "description": "全京都最风雅的冬日暖席之一：坐上铺着红毡的古木书院，障子门外直面雪覆池庭，围吃一锅滚烫的七草汤豆腐。",
+        "pitfall_warning": "古都薄雪通常在上午 10:00 前后开始消融，需配合「明朝雪化粧予報」抢早抵达。"
+      },
+      "plan_b": {
+        "label": "暖冬無雪 B 計画",
+        "condition": "洛中清晨未降雪或日出迅速融化时",
+        "target_spot_id": "yukiguni-01",
+        "action_text": "直奔京都站乘 JR 北陆线 65 分钟前往「#01 余吴湖镜面雪岸」，稳妥收下真雪湖景。"
+      },
+      "image": "./assets/spots/yukiguni-04.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-05",
+      "order": 5,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "京都左京 · 诗仙堂寒椿雪庭",
+      "name_ja": "詩仙堂 丈山寺・一乗寺",
+      "tategaki_title": "寒椿ひとつ、添水の響",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 35.0442,
+        "lng": 135.7963
+      },
+      "elevation_m": 124,
+      "amedas_snow_id": "61286",
+      "amedas_weather_id": "61286",
+      "amedas_label": "京都左京",
+      "transit_tier": "rail_direct",
+      "transit_note": "睿山电铁「一乘寺站」步行约 10 分钟，免挤市区巴士",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "住宅小巷平缓，进寺前有短缓石阶",
+      "best_light_window": "09:00–11:30 柔和雪光映寒椿 · 午后静巷书店漫游",
+      "narrative": [
+        "倚着比睿山麓的安静文人旧居，每至冬日，白砂庭园与圆润修剪的杜鹃丛上覆满薄雪，几朵沾雪的绯红寒椿恰如点墨，竹筒添水在寂静中笃然作响。",
+        "即使没撞上积雪，从诗仙堂沿着一乘寺生活感十足的平缓小巷散步，顺访木造名书店「恵文社」，本身就是一段极其松弛的京都冬日午后。"
+      ],
+      "warm_shelter": {
+        "name": "アカツキコーヒー (Akatsuki Coffee)",
+        "category": "臨水原木珈琲",
+        "distance_label": "回一乘寺站途中步行约 8 分钟",
+        "description": "夫妇经营、故意不放任何背景音乐的极静原木咖啡馆。在磨豆轻响里喝京都名豆 WEEKENDERS 热手冲，配一份温热苹果塔。",
+        "pitfall_warning": "周日或不定休请提前留意店铺营业日；客满时请轻声候位。"
+      },
+      "plan_b": {
+        "label": "高处追雪 B 計画",
+        "condition": "一乘寺山麓未积雪、想多看几厘米树雪时",
+        "target_spot_id": "yukiguni-03",
+        "action_text": "继续沿着洛北山线北上「#03 大原宝泉院」，海拔高出 160m 更易留雪。"
+      },
+      "image": "./assets/spots/yukiguni-05.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-06",
+      "order": 6,
+      "corridor_id": "kansai",
+      "corridor_no": "第一廊",
+      "corridor_name": "古都淡雪",
+      "name_zh": "京都南丹 · 美山茅葺之里雪堤",
+      "name_ja": "美山かやぶきの里（由良川）",
+      "tategaki_title": "由良川の堤、茅葺の雪",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 35.3375,
+        "lng": 135.5392
+      },
+      "elevation_m": 248,
+      "amedas_snow_id": "61206",
+      "amedas_weather_id": "61206",
+      "amedas_label": "南丹美山 (190m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "JR 山阴本线「园部/日吉站」换乘南丹市营巴士可达",
+      "walkability": "flat_cleared",
+      "footwear_note": "由良川草坡堤坝与村道全平缓，建议防水高帮短靴",
+      "best_light_window": "15:00–17:00 斜阳洒过茅草屋檐与雪堤",
+      "narrative": [
+        "由良川缓缓绕过 39 栋依然住着原住民的茅草木屋，没有检票围墙，也没有大喇叭叫卖。冬日雪落之时，开阔平缓的河堤、红邮筒与山间白雾构成关西最原生的《小森林》式聚落画卷。",
+        "只需沿主道慢步走到溪边转一圈，听见柴烟味从哪座老屋飘出，脚步自然就会慢下来。"
+      ],
+      "warm_shelter": {
+        "name": "カフェギャラリー 彩花 / カフェ美卵",
+        "category": "臨水原木珈琲",
+        "distance_label": "聚落内部步行 2 分钟",
+        "description": "「彩花」藏在茅葺古民家里，坐木格玻璃窗边丸茶几喝热茶；「カフェ美卵」冬季除年末年初数日外常开，可尝温润手工鸡蛋布丁。",
+        "pitfall_warning": "美山冬季雪灯廊活动期须提前预约交通，平日往返巴士班次偏少请先查好末班时间。"
+      },
+      "plan_b": {
+        "label": "真豪雪茅葺 B 計画",
+        "condition": "关西暖冬美山积雪不足 10cm 时",
+        "target_spot_id": "yukiguni-18",
+        "action_text": "升级直奔两米豪雪保证的北陆「#18 五箇山相仓・菅沼合掌村」。"
+      },
+      "image": "./assets/spots/yukiguni-06.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-07",
+      "order": 7,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "越后汤泽 · 西口消雪老街与雪林",
+      "name_ja": "越後湯沢温泉通り・主水公園",
+      "tategaki_title": "隧道を抜け、湯気の雪街",
+      "positioning": "平替",
+      "replaces_hotspot": "GALA 汤泽滑雪场喧闹室内商场",
+      "coords": {
+        "lat": 36.9361,
+        "lng": 138.8094
+      },
+      "elevation_m": 356,
+      "amedas_snow_id": "54841",
+      "amedas_weather_id": "54841",
+      "amedas_label": "越後湯沢 (332m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "东京乘上越新干线 75 分钟穿出清水隧道第一站",
+      "walkability": "flat_cleared",
+      "footwear_note": "西口老街内置温泉消雪喷水（消雪パイプ），平路不结冰",
+      "best_light_window": "15:30–16:45 蓝调煤气灯与积雪屋檐",
+      "narrative": [
+        "川端康成笔下「穿过县界长长的隧道，便是雪国」的地理坐标正是这里。避开东侧挤满雪具的商业入口，从西口走出即是装有温泉融雪喷水的安静老街，两侧雪墙常常高过人肩。",
+        "漫步到主水公园一带的雪林，鹅毛大雪无声落下，路旁温泉蒸气升腾，从东京早上的干冷晴天切换至此只需一杯咖啡的时间。"
+      ],
+      "warm_shelter": {
+        "name": "HATAGO井仙 · 温泉珈琲 水屋",
+        "category": "臨水原木珈琲",
+        "distance_label": "越后汤泽站西口步行 1 分钟",
+        "description": "古民家风格木造旅笼一楼喫茶，隔着木格窗看街外两米雪墙飘雪，喝温泉水萃取的热咖啡配鱼沼米粉瑞士卷「湯澤るうろ」。",
+        "pitfall_warning": "街道消雪管道会喷出温水，穿普通布鞋易溅湿，务必着防水鞋面靴子。"
+      },
+      "plan_b": {
+        "label": "零吹風全室内 B 計画",
+        "condition": "遇鹅毛暴雪不想在户外久走时",
+        "target_spot_id": "yukiguni-08",
+        "action_text": "换乘北越急行北北线直达「#08 松代农舞台」，室内廊桥直通免吹一丝冷风。"
+      },
+      "image": "./assets/spots/yukiguni-07.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-08",
+      "order": 8,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "越后妻有 · 松代「农舞台」豪雪梯田",
+      "name_ja": "まつだい「農舞台」棚田の雪",
+      "tategaki_title": "鏡の卓上、棚田の白雪",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 37.1271,
+        "lng": 138.6105
+      },
+      "elevation_m": 215,
+      "amedas_snow_id": "54676",
+      "amedas_weather_id": "54676",
+      "amedas_label": "十日町・松代 (185m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "北越急行北北线「松代站」室内廊桥直连场馆，拖行李零风雪",
+      "walkability": "flat_cleared",
+      "footwear_note": "全室内廊桥与暖气展厅，极度友善怕冷者",
+      "best_light_window": "11:00–14:30 正午漫反射映照蓝镜餐桌",
+      "narrative": [
+        "日本豪雪量最高的内陆梯田地带之一，隆冬时节连电线杆都快被厚雪没过半腰。最难得的是它对旅人极其温柔——无需踩雪跋涉，走出检票口穿过一条暖廊桥便站上开阔的二楼玻璃厅。",
+        "窗外是卡巴科夫的《棚田》雕塑群与无垠雪谷，室内静谧克制的现代设计让豪雪化作一幅可以边喝热汤边凝视的长卷。"
+      ],
+      "warm_shelter": {
+        "name": "越後まつだい里山食堂",
+        "category": "臨水原木珈琲",
+        "distance_label": "场馆 2F 室内直达",
+        "description": "全年开馆的里山名店，整面落地窗正对雪原梯田，天蓝色镜面餐桌把窗外漫山白雪对称倒映在热蔬菜汤与咖啡杯旁（雪原版床红叶）。",
+        "pitfall_warning": "餐厅周二、周三常休，出发前请避开休馆日安排行程。"
+      },
+      "plan_b": {
+        "label": "帰途温泉老街 B 計画",
+        "condition": "遇周二/周三里山食堂休馆时",
+        "target_spot_id": "yukiguni-07",
+        "action_text": "乘北北线返回「#07 越后汤泽西口消雪老街」，进水屋咖啡暖身。"
+      },
+      "image": "./assets/spots/yukiguni-08.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-09",
+      "order": 9,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "长野小布施 · 栗木防滑雪巷与酒藏",
+      "name_ja": "小布施 栗の小径",
+      "tategaki_title": "栗木の小径、白壁と茶",
+      "positioning": "平替",
+      "replaces_hotspot": "地狱谷雪猴 1.6km 结冰泥泞山路",
+      "coords": {
+        "lat": 36.6953,
+        "lng": 138.3172
+      },
+      "elevation_m": 345,
+      "amedas_snow_id": "48156",
+      "amedas_weather_id": "48156",
+      "amedas_label": "北信長野",
+      "transit_tier": "rail_direct",
+      "transit_note": "长野站乘长野电铁 30 分钟直达「小布施站」",
+      "walkability": "flat_cleared",
+      "footwear_note": "全镇铺设防滑栗木方块砖（栗の小径），100% 平路",
+      "best_light_window": "13:00–16:00 午后淡阳映白壁土藏",
+      "narrative": [
+        "与其在寒风里踩着 1.6 公里泥泞结冰山路赶往地狱谷雪猴苑，不如在长野电铁半小时处下车，拐进铺满厚栗木砖的小布施内庭小径。",
+        "白壁黑瓦土藏间家家户户修整出精致枯雪庭园，没有商业叫卖，葛饰北斋晚年曾在此停驻作画，冬日午后静得连木屐踏雪都能听得清清楚楚。"
+      ],
+      "warm_shelter": {
+        "name": "栗の木テラス / 酒藏 傘風楼",
+        "category": "臨水原木珈琲",
+        "distance_label": "小径沿途步行 3 分钟",
+        "description": "古雅洋馆茶室「栗の木テラス」提供世界名茶热红茶与现挤信州栗子蒙布朗；隔墙即是百年酒藏「桝一市村酒造場」的暖木餐席。",
+        "pitfall_warning": "小布施偏盆地气候，积雪量小于饭山，但栗木巷庭园氛围全年优雅从容。"
+      },
+      "plan_b": {
+        "label": "豪雪加码 B 計画",
+        "condition": "小布施盆地晴干少雪、想看齐腰厚雪时",
+        "target_spot_id": "yukiguni-10",
+        "action_text": "回长野站乘北陆新干线 11 分钟直抵「#10 北信浓饭山千曲川雪屋村」。"
+      },
+      "image": "./assets/spots/yukiguni-09.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-10",
+      "order": 10,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "北信浓饭山 · 千曲川雪原与雪屋村",
+      "name_ja": "飯山 千曲川・かまくらの里",
+      "tategaki_title": "千曲の雪原、灯る雪室",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.8906,
+        "lng": 138.3881
+      },
+      "elevation_m": 318,
+      "amedas_snow_id": "48066",
+      "amedas_weather_id": "48066",
+      "amedas_label": "飯山 (311m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "北陆新干线「饭山站」直达；雪屋村换乘巴士 15 分钟即达平地雪田",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "开阔平地雪田，雪屋季建议防水高筒雪靴",
+      "best_light_window": "15:30–17:30 雪屋煤灯初亮与远山靛蓝",
+      "narrative": [
+        "日本降雪最丰厚的盆地之一，千曲川两岸化作一眼望不到头的绵软白田。每逢深冬，信浓平田野上会手工筑起二十余座一人半高的纯白雪屋（かまくら）。",
+        "傍晚暮色转为钴蓝时，屋洞里暖橘灯光逐一亮起，周围只有风掠过雪脊的静响，温厚得像一册老绘本。"
+      ],
+      "warm_shelter": {
+        "name": "レストランかまくら村 / café 花あかり",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "雪田内零距离 / 饭山老街步行可达",
+        "description": "1月下旬至2月底可钻进真厚雪屋围炉吃滚烫信州味增蘑菇火锅「のろし鍋」；平日老街则有木造「高橋まゆみ人形館 · café 花あかり」看雪田喝抹茶。",
+        "pitfall_warning": "雪屋火锅与返程晚班巴士需提前预约，且非营业期（12月/3月）请转看千曲川雪堤与花あかり。"
+      },
+      "plan_b": {
+        "label": "非雪屋期 B 計画",
+        "condition": "非 1月下旬至 2月底或遇强吹雪时",
+        "target_spot_id": "yukiguni-08",
+        "action_text": "在饭山站直接换乘 JR 饭山线观赏千曲川豪雪车窗，衔接「#08 松代农舞台」。"
+      },
+      "image": "./assets/spots/yukiguni-10.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-11",
+      "order": 11,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "长野安昙野 · 蓼川不冻清溪水车",
+      "name_ja": "安曇野 大王わさび農場（蓼川）",
+      "tategaki_title": "不凍の蓼川、水車の霧",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.3396,
+        "lng": 137.9082
+      },
+      "elevation_m": 528,
+      "amedas_snow_id": "48361",
+      "amedas_weather_id": "48361",
+      "amedas_label": "松本・安曇野",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "JR 大糸线「穗高站」出站打车约 10 分钟直达（免冬日骑行受冻）",
+      "walkability": "flat_cleared",
+      "footwear_note": "100% 平地溪畔步道零台阶，防水短靴轻松漫步",
+      "best_light_window": "08:30–10:30 清溪朝雾与雪山同框 · 15:00–16:30 柔光逆照",
+      "narrative": [
+        "冬日版《小森林》的真实范本。源自北阿尔卑斯全年恒温 13°C 的地下水涌入蓼川，即便两岸田埂与茅檐覆满白雪，溪水依然碧绿透亮、丝毫不结冰，水草在暖流中轻轻摇曳。",
+        "三座古朴木水车在淡淡白雾间缓慢转动，抬头便是晴朗而巍峨的常念岳雪峰，整条水岸平坦开阔、清静舒展。"
+      ],
+      "warm_shelter": {
+        "name": "湧水飯釜 大王庵 / DAIO's CAFE",
+        "category": "臨水原木珈琲",
+        "distance_label": "三连水车旁步行 3 分钟",
+        "description": "冬季照常营业的临水木屋空间，坐在暖气窗边喝热饮或吃刚出锅的信州山葵茶泡饭，窗外即是碧绿清溪与雪峰。",
+        "pitfall_warning": "冬季农场 16:00 闭园且站前出租车不多，回穗高站前可在入口处请服务台协助叫车。"
+      },
+      "plan_b": {
+        "label": "城下町串联 B 計画",
+        "condition": "午后返程想进城继续暖身散步时",
+        "target_spot_id": "yukiguni-12",
+        "action_text": "乘 JR 大糸线 30 分钟返回「#12 松本城乌城雪水堀」，直奔老铺民艺喫茶。"
+      },
+      "image": "./assets/spots/yukiguni-11.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-12",
+      "order": 12,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "长野松本 · 乌城雪水堀与民艺雪巷",
+      "name_ja": "松本城・女鳥羽川",
+      "tategaki_title": "烏城の氷堀、民藝の珈琲",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.2387,
+        "lng": 137.9689
+      },
+      "elevation_m": 592,
+      "amedas_snow_id": "48361",
+      "amedas_weather_id": "48361",
+      "amedas_label": "松本 (610m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "JR 特急直达松本站，出站全程平路步行 15 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "城区平坦人行道，普通防滑短靴即可",
+      "best_light_window": "08:00–10:00 晴朗北阿尔卑斯雪峰映乌城 · 16:00–16:45 蓝调护城河",
+      "narrative": [
+        "日本晴天率极高的内陆盆地城市，虽然城内未必天天厚雪，但北阿尔卑斯雪墙在澄澈天空下如屏障般耸立在漆黑松本城后方，薄冰护城河倒映出黑白朱三色构图。",
+        "沿女鸟羽川清浅水岸走过中町白壁土藏小巷，节奏慢得像一座山麓小书斋。"
+      ],
+      "warm_shelter": {
+        "name": "珈琲まるも (Coffee Marumo)",
+        "category": "臨水原木珈琲",
+        "distance_label": "女鸟羽川岸步行 6 分钟",
+        "description": "1956 年创业的传奇老铺，满室都是温润厚重的松本民艺胡桃木家具与木格花窗。在低吟的古典乐里喝热手冲、配厚烤吐司，浑身瞬间回暖。",
+        "pitfall_warning": "虽雪层较薄但晨间气温常降至 -5°C，请备妥防风手套与围巾。"
+      },
+      "plan_b": {
+        "label": "不凍清溪 B 計画",
+        "condition": "想要更多乡野水岸与山野田园感时",
+        "target_spot_id": "yukiguni-11",
+        "action_text": "乘 JR 大糸线 30 分钟北上穗高站直抵「#11 安昙野蓼川不冻清溪」。"
+      },
+      "image": "./assets/spots/yukiguni-12.jpg",
+      "image_credit": "Brian Jeffery Beggerly from Singapore (CC BY 2.0)"
+    },
+    {
+      "id": "yukiguni-13",
+      "order": 13,
+      "corridor_id": "shinetsu",
+      "corridor_no": "第二廊",
+      "corridor_name": "穿隧越後・信州",
+      "name_zh": "中轻井泽 · 汤川森林雪溪木栈道",
+      "name_ja": "中軽井沢 湯川渓流・星野エリア",
+      "tategaki_title": "湯川の木道、落葉松の霜",
+      "positioning": "平替",
+      "replaces_hotspot": "轻井泽奥特莱斯与旧银座商业街",
+      "coords": {
+        "lat": 36.3592,
+        "lng": 138.5874
+      },
+      "elevation_m": 995,
+      "amedas_snow_id": "48331",
+      "amedas_weather_id": "48331",
+      "amedas_label": "軽井沢 (999m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "东京北陆新干线 70 分钟抵轻井泽，转免费接驳巴士/信浓铁道直达",
+      "walkability": "flat_cleared",
+      "footwear_note": "汤川林间木栈道平整除雪，普通防滑冬靴可走",
+      "best_light_window": "08:30–11:00 清冽晨光穿透雾凇落叶松",
+      "narrative": [
+        "彻底绕开吵闹的购物奥莱与旧街人流，从星野榆树街小镇旁拐入沿着不冻汤川铺设的林间木栈道。千米海拔的清晨常常结满晶莹白霜，冷杉与溪石在清冽空气里极度安静。",
+        "栈道平缓不费力，散步半小时刚好把身体微微走热，正好推门钻进溪畔的木造书店咖啡或落地窗桧木温泉。"
+      ],
+      "warm_shelter": {
+        "name": "丸山珈琲 ハルニレテラス店 / 蜻蛉之汤",
+        "category": "渓畔日帰秘湯",
+        "distance_label": "汤川栈道旁步行 2 分钟",
+        "description": "在「丸山珈琲」满墙原木书架旁捧着世界冠军烘焙热手冲望溪林落雪；再往前走几步便是「星野 蜻蛉之汤」巨幅落地窗桧木汤池。",
+        "pitfall_warning": "轻井泽属太平洋侧干冷晴带，降雪天数偏少；看重厚雪者建议直接启程 B 计划。"
+      },
+      "plan_b": {
+        "label": "暖冬無雪 B 計画",
+        "condition": "轻井泽当日晴干无积雪时",
+        "target_spot_id": "yukiguni-10",
+        "action_text": "回轻井泽站乘同条北陆新干线北上 45 分钟，直达豪雪「#10 饭山千曲川」。"
+      },
+      "image": "./assets/spots/yukiguni-13.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-14",
+      "order": 14,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "金泽 · 长町武家屋敷土墙融雪渠",
+      "name_ja": "長町武家屋敷跡・野村家",
+      "tategaki_title": "土塀の雪薦、曲水の茶席",
+      "positioning": "平替",
+      "replaces_hotspot": "兼六园旅游大巴主道",
+      "coords": {
+        "lat": 36.5641,
+        "lng": 136.6502
+      },
+      "elevation_m": 22,
+      "amedas_snow_id": "56227",
+      "amedas_weather_id": "56227",
+      "amedas_label": "金沢",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "金泽站乘城下町巴士约 10 分钟「香林坊」下车步行即入巷",
+      "walkability": "flat_cleared",
+      "footwear_note": "市内融雪步道完备、全平缓石板巷",
+      "best_light_window": "09:00–11:00 落雪斜洒土黄稻草荐 · 16:00–16:45 暮色静巷",
+      "narrative": [
+        "每逢十二月，金泽居民便为武家土墙编上暖黄色稻草防寒帘（こも掛け）。不结冰的清澈用水渠贴着石板巷蜿蜒流淌，比大巴扎堆的兼六园主道清静得多，充满活生生的城下町肌理。",
+        "北陆海风虽湿冷，但整个老巷平坦无台阶，走上几百米便能拐进藏着立体曲水雪庭的古老宅邸。"
+      ],
+      "warm_shelter": {
+        "name": "武家屋敷迹 野村家 · 二楼茶室「不莫庵」",
+        "category": "古刹熱茶湯豆腐",
+        "distance_label": "长町核心巷内步行 1 分钟",
+        "description": "脱鞋登上榻榻米暖席，手捧温热抹茶与加贺落雁，隔着木格回廊俯瞰挂满雪吊的立体曲水池庭。",
+        "pitfall_warning": "金泽冬季湿雪易溅湿裤脚，亦常有阵雨夹雪，建议随身携带一把耐风透明长伞。"
+      },
+      "plan_b": {
+        "label": "極簡水鏡 B 計画",
+        "condition": "想体验更纯粹现代的静默观雪空间时",
+        "target_spot_id": "yukiguni-15",
+        "action_text": "平路步行约 12 分钟前往「#15 铃木大拙馆水镜之庭」，零台阶避风静坐。"
+      },
+      "image": "./assets/spots/yukiguni-14.jpg",
+      "image_credit": "Wikipedia Commons · 長町武家屋敷"
+    },
+    {
+      "id": "yukiguni-15",
+      "order": 15,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "金泽本多之森 · 铃木大拙馆水镜雪庭",
+      "name_ja": "鈴木大拙館（水鏡の庭）",
+      "tategaki_title": "水鏡の庭、無音の降雪",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.5594,
+        "lng": 136.6631
+      },
+      "elevation_m": 28,
+      "amedas_snow_id": "56227",
+      "amedas_weather_id": "56227",
+      "amedas_label": "金沢本多の森",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "金泽站乘城下町巴士至「本多町」步行 4 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "全程无障碍平路与室内暖廊，极度舒适",
+      "best_light_window": "13:30–16:00 阴雪天灰蓝水镜质感最极致",
+      "narrative": [
+        "谷口吉生的建筑克制到只剩石壁、方水与天光。冬天落雪时，整座方形水镜庭园静得能听见雪片落入浅水的微弱涟漪，灰石与铅白雪空在水平面上对称展开。",
+        "这里是暴风雪天依然能维持绝对优雅的避风港——不用撑伞奔波，只需坐在悬挑于水面上的「思索空间」静静放空半小时。"
+      ],
+      "warm_shelter": {
+        "name": "菓ふぇ MURAKAMI 長屋門本店",
+        "category": "古刹熱茶湯豆腐",
+        "distance_label": "平路步行约 5 分钟",
+        "description": "明治 44 年创业的加贺和果子老铺，对着雪覆内庭吃现烤温热白玉团子、抹茶蕨饼配滚烫加贺棒茶。",
+        "pitfall_warning": "铃木大拙馆逢周一休馆，请注意避开安排。"
+      },
+      "plan_b": {
+        "label": "城下町散步 B 計画",
+        "condition": "遇周一休馆或想逛老巷时",
+        "target_spot_id": "yukiguni-14",
+        "action_text": "平路步行 12 分钟转至「#14 金泽长町武家屋敷土墙融雪渠」。"
+      },
+      "image": "./assets/spots/yukiguni-15.jpg",
+      "image_credit": "金沢市 (CC BY 2.1 jp)"
+    },
+    {
+      "id": "yukiguni-16",
+      "order": 16,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "富山高冈 · 雨晴海岸海上立山雪墙",
+      "name_ja": "雨晴海岸（海越しの立山連峰）",
+      "tategaki_title": "海越しの白壁、立山三千尺",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.8163,
+        "lng": 137.0422
+      },
+      "elevation_m": 8,
+      "amedas_snow_id": "55091",
+      "amedas_weather_id": "55091",
+      "amedas_label": "高岡伏木・雨晴",
+      "transit_tier": "rail_direct",
+      "transit_note": "高冈站换 JR 冰见线直达「雨晴站」，出站平路步行 5 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "平缓海岸步道，普通防水短靴即可",
+      "best_light_window": "07:00–09:30 破晓气岚与立山赤染 · 16:00–16:50 海岸蓝调",
+      "narrative": [
+        "全球极其罕见的零海拔观三千米雪山奇观：铅灰色的富山湾浪花拍打着近岸女岩礁石，而海平线正后方毫无遮挡地拔起连绵纯白的立山连峰雪墙。",
+        "贴海铁道偶有朱红色单节冰见线列车鸣笛滑过，站台、海浪、孤松与雪山连成一幅极具日本海苍茫感的宽画幅电影。"
+      ],
+      "warm_shelter": {
+        "name": "道の駅 雨晴 · Cafe ISOMI TERRACE",
+        "category": "臨水原木珈琲",
+        "distance_label": "海岸马路正对面 60 米",
+        "description": "纯白现代临海建筑，冬季照常营业。坐二楼暖气落地窗前喝热拿铁，同时将大海、雪峰与驶过的朱红单节火车框进视线。",
+        "pitfall_warning": "海上立山高度依赖晴朗通透的冬日早晨；若阴雪厚云遮山请直接切换 B 计划。"
+      },
+      "plan_b": {
+        "label": "陰雪天水墨 B 計画",
+        "condition": "阴雪云厚遮蔽立山连峰时",
+        "target_spot_id": "yukiguni-17",
+        "action_text": "回高冈乘巴士转赴「#17 庄川峡暖舱游船」，阴雪雾气下峡谷水墨感反而封神。"
+      },
+      "image": "./assets/spots/yukiguni-16.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-17",
+      "order": 17,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "富山砺波 · 庄川峡暖舱水墨雪见游船",
+      "name_ja": "庄川峡遊覧船（長崎橋周遊）",
+      "tategaki_title": "碧渓の雪舟、水墨の橋",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.5675,
+        "lng": 136.9961
+      },
+      "elevation_m": 165,
+      "amedas_snow_id": "55141",
+      "amedas_weather_id": "55141",
+      "amedas_label": "砺波・庄川",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "高冈 / 新高冈站乘加越能巴士直达小牧水库码头",
+      "walkability": "flat_cleared",
+      "footwear_note": "全程几乎零步行、零吹风，长辈与怕冷星人满分选点",
+      "best_light_window": "10:00–14:30 阴雪水雾最似宋元山水画",
+      "narrative": [
+        "冬日里一步雪路都不用走、却能置身最深沉水墨雪峡的方式。游船滑出小牧水库，两岸陡峭林崖被厚雪染成黑白泼墨，碧绿色不冻峡水悄无声息托起倒影，远处朱红长崎大桥悬于雾气之间。",
+        "推荐冬季专属的 25 分钟「长崎桥短程周游」，节奏恰到好处，连大晴天都未必比得上细雪纷飞时的幽玄层次。"
+      ],
+      "warm_shelter": {
+        "name": "全封闭暖气游船客舱",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "乘船全程 0 米（移动暖屋）",
+        "description": "宽大防雾观景玻璃将刺骨峡风隔在窗外，暖舱座椅稳妥舒适，可随时走到微凉甲板拍两张照片立刻退回室内。",
+        "pitfall_warning": "高冈往返小牧码头的巴士班次有限，建议上船前先拍好返程时刻表。"
+      },
+      "plan_b": {
+        "label": "晴天海山 B 計画",
+        "condition": "当日万里晴空、能见度极佳时",
+        "target_spot_id": "yukiguni-16",
+        "action_text": "顺路返回高冈换 JR 冰见线直奔「#16 雨晴海岸」，晴冬立山雪墙可遇不可求。"
+      },
+      "image": "./assets/spots/yukiguni-17.jpg",
+      "image_credit": "Wikipedia Commons · 庄川峡"
+    },
+    {
+      "id": "yukiguni-18",
+      "order": 18,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "富山南砺 · 五箇山相仓/菅沼合掌村",
+      "name_ja": "五箇山 相倉・菅沼合掌造り集落",
+      "tategaki_title": "五箇山の深雪、囲炉裏の煙",
+      "positioning": "平替",
+      "replaces_hotspot": "白川乡荻町正午人海与商业叫卖",
+      "coords": {
+        "lat": 36.4262,
+        "lng": 136.936
+      },
+      "elevation_m": 405,
+      "amedas_snow_id": "52081",
+      "amedas_weather_id": "52081",
+      "amedas_label": "白川・五箇山 (480m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "新高冈站乘世界遗产巴士直达（与白川乡同线但提前下车）",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "村内乡道积雪常逾两米，建议防水高筒防滑靴",
+      "best_light_window": "09:30–11:30 晨雾散尽 · 15:30–16:45 屋檐暖灯初点",
+      "narrative": [
+        "同列世界文化遗产，比起中午游览车挤满主街、商铺连绵的白川乡荻町，提前几站下车的五箇山相仓与菅沼保留了惊人的原生态克制——零大喇叭揽客，只有陡峭茅葺厚雪、田埂水声与袅袅柴烟。",
+        "村落尺幅小巧舒展，不用急行军就能在安静得只剩脚步声的雪巷里慢慢兜完一圈。"
+      ],
+      "warm_shelter": {
+        "name": "合掌古民家茶屋 まつや / 吾郎平",
+        "category": "臨水原木珈琲",
+        "distance_label": "聚落内步行 2 分钟",
+        "description": "在厚重茅草屋檐与熏黑粗梁下围着暖炉坐下，喝一碗热腾腾的山菜荞麦茶与手作甜酒，看屋外屋檐雪块偶尔滑落。",
+        "pitfall_warning": "特大暴雪时山区公路偶发临时管制；巴士末班较早，切勿错过回新高冈班次。"
+      },
+      "plan_b": {
+        "label": "暴雪管制 B 計画",
+        "condition": "山区公路受特大暴雪管制或巴士停运时",
+        "target_spot_id": "yukiguni-14",
+        "action_text": "退回新高冈乘北陆新干线 14 分钟抵「#14 金泽长町武家屋敷」，融雪平路稳妥。"
+      },
+      "image": "./assets/spots/yukiguni-18.jpg",
+      "image_credit": "Wikimedia Commons · 世界遺産菅沼合掌集落"
+    },
+    {
+      "id": "yukiguni-19",
+      "order": 19,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "飞驒古川 · 濑户川白壁土藏雪渠",
+      "name_ja": "飛騨古川 瀬戸川と白壁土蔵街",
+      "tategaki_title": "白壁の雪渠、飛騨の静町",
+      "positioning": "平替",
+      "replaces_hotspot": "飞驒高山三町老街人挤人",
+      "coords": {
+        "lat": 36.2374,
+        "lng": 137.1873
+      },
+      "elevation_m": 495,
+      "amedas_snow_id": "52041",
+      "amedas_weather_id": "52041",
+      "amedas_label": "飛騨河合・古川 (464m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "高山站乘 JR 高山线仅 15 分钟直达「飞驒古川站」",
+      "walkability": "flat_cleared",
+      "footwear_note": "100% 平缓古镇水渠石板路，普通防滑冬靴即可",
+      "best_light_window": "13:30–16:15 午后柔光照白壁与清渠雪缘",
+      "narrative": [
+        "离高山喧闹老街仅一站火车，空气瞬间换了一种音量。雪覆盖着白壁土藏的黑瓦斜顶，融雪清水沿着濑户川石砌水渠静静流动，整条老町像被按下了静音键。",
+        "这里仍是当地人真实居住的木工匠之乡，随处可见飞驒阔叶木作与酒藏老铺的朴素生活秩序。"
+      ],
+      "warm_shelter": {
+        "name": "FabCafe Hida（古民家木工咖啡）",
+        "category": "臨水原木珈琲",
+        "distance_label": "濑户川旁步行 3 分钟",
+        "description": "藏在百年町屋里的阔叶木工坊咖啡馆，冬季正常营业。喝热香料南瓜浓汤或手冲配荏胡麻胡桃布朗尼，同街另备古民家暖席「OHAKO」。",
+        "pitfall_warning": "冬季排雷：旧攻略常推的「壱之町珈琲店」目前已暂停营业，切勿跑空；FabCafe 周二/三休。"
+      },
+      "plan_b": {
+        "label": "高空雪頂 B 計画",
+        "condition": "想看更震撼的三千米群峰雪冠时",
+        "target_spot_id": "yukiguni-20",
+        "action_text": "回高山站转乘浓飞巴士前往「#20 新穗高双层缆车」，零爬山直抵 2,156m 雪顶。"
+      },
+      "image": "./assets/spots/yukiguni-19.jpg",
+      "image_credit": "雪国抄 · 特刊插画摄影"
+    },
+    {
+      "id": "yukiguni-20",
+      "order": 20,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "奥飞驒 · 新穗高双层缆车雪冠展望",
+      "name_ja": "新穂高ロープウェイ（西穂高口）",
+      "tategaki_title": "雲表の雪峰、二階建て索道",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.2872,
+        "lng": 137.5753
+      },
+      "elevation_m": 2156,
+      "amedas_snow_id": "52051",
+      "amedas_weather_id": "52146",
+      "amedas_label": "奥飛騨神岡・西穂高口 (2156m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "高山站浓飞巴士直达新穗高温泉站，双层缆车免爬山直上",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "展望台全平缓，千石园地雪回廊除雪整齐，需防风羽绒与防水靴",
+      "best_light_window": "09:30–12:00 晴冬早晨能见度最高、枪岳无云",
+      "narrative": [
+        "日本唯一的双层缆车穿过层层裹着厚雪的针叶林，几分钟便将人轻柔抬升至海拔 2,156 米。不用背重装、不用爬一步山，就能在西穗高口平视枪岳与穗高连峰巍峨的纯白雪冠。",
+        "站外千石园地冬季开辟出齐人高的「雪之回廊」，散步一圈既开阔又毫无险坡压迫感。"
+      ],
+      "warm_shelter": {
+        "name": "山頂カフェ いただき (Café Itadaki)",
+        "category": "臨水原木珈琲",
+        "distance_label": "西穗高口站台室内直连",
+        "description": "全面焕新的极简原木高空咖啡馆，坐在两千多米暖气大木窗旁吃现烤热牛角包配手冲咖啡，云海雪峰铺满眼前。",
+        "pitfall_warning": "山顶气温常低于 -10°C 且强风时缆车可能停运；出发前留意实时风速。"
+      },
+      "plan_b": {
+        "label": "強風停運 B 計画",
+        "condition": "山顶强风导致双层缆车停运或浓雾封顶时",
+        "target_spot_id": "yukiguni-21",
+        "action_text": "原巴士线提前在平汤/福地下车，零折返切入「#21 奥飞驒古民家雪巷秘汤」。"
+      },
+      "image": "./assets/spots/yukiguni-20.jpg",
+      "image_credit": "oimo (CC BY-SA 3.0)"
+    },
+    {
+      "id": "yukiguni-21",
+      "order": 21,
+      "corridor_id": "hokuriku",
+      "corridor_no": "第三廊",
+      "corridor_name": "北陸雪吊・合掌",
+      "name_zh": "奥飞驒 · 福地/平汤古民家雪巷秘汤",
+      "name_ja": "奥飛騨 福地温泉・平湯民俗館",
+      "tategaki_title": "飛騨の湯煙、合掌の雪夜",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 36.2201,
+        "lng": 137.5358
+      },
+      "elevation_m": 1248,
+      "amedas_snow_id": "52051",
+      "amedas_weather_id": "52146",
+      "amedas_label": "奥飛騨神岡・平湯",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "高山站 / 松本站浓飞巴士直达平汤温泉总站",
+      "walkability": "flat_cleared",
+      "footwear_note": "山村主巷平缓好走，防滑高帮短靴为宜",
+      "best_light_window": "15:30–17:30 露天白烟映蓝调落雪屋檐",
+      "narrative": [
+        "没有霓虹招牌与喧嚣商店街，奥飞驒山谷里的平汤与福地保留着飞驒木造山村最朴素的冬夜肌理。鹅毛大雪压低黑瓦与茅檐，只有硫磺暖雾从木栅栏后悄悄飘过小巷。",
+        "这里是新穗高缆车大风停运时的完美托底，也是不留宿也能优雅泡汤发呆的山间歇脚点。"
+      ],
+      "warm_shelter": {
+        "name": "平湯民俗館 · 禄次 / 福地 舎湯",
+        "category": "渓畔日帰秘湯",
+        "distance_label": "平汤巴士总站步行约 5 分钟",
+        "description": "合掌古民家改建的朴素日归露天汤「平湯の湯」与围炉茶屋「禄次」；往深处一站福地温泉另有带围炉足汤木廊的「舎湯」。",
+        "pitfall_warning": "山间日归汤毛巾建议自备或现场购买，傍晚巴士返回高山需预留候车时间。"
+      },
+      "plan_b": {
+        "label": "晴朗登高 B 計画",
+        "condition": "遇无风万里晴空时",
+        "target_spot_id": "yukiguni-20",
+        "action_text": "继续乘巴士往山谷深处一站，直达「#20 新穗高双层缆车」登高看雪峰。"
+      },
+      "image": "./assets/spots/yukiguni-21.jpg",
+      "image_credit": "Wikimedia Commons · Hirayu onsen03s3872.jpg"
+    },
+    {
+      "id": "yukiguni-22",
+      "order": 22,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "福岛奥会津 · 只见川雾凇 & 汤野上雪驿",
+      "name_ja": "只見線霧氷・湯野上温泉駅",
+      "tategaki_title": "茅葺の駅舎、囲炉裏の雪",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 37.3041,
+        "lng": 139.8953
+      },
+      "elevation_m": 495,
+      "amedas_snow_id": "36426",
+      "amedas_weather_id": "36426",
+      "amedas_label": "奥会津只見 (377m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "会津若松站乘只见线观河湾雾凇，衔接会津铁道直达「汤野上温泉站」",
+      "walkability": "flat_cleared",
+      "footwear_note": "下月台即全平缓，不爬山不挨冻的铁道慢游",
+      "best_light_window": "08:30–11:30 晨雾翡翠河湾与雪车进站",
+      "narrative": [
+        "被誉为日本最静谧的秘境雪国铁道之一：只见川翡翠般的碧水倒映着雾凇白岸，而顺路相连的「汤野上温泉站」更是全日本唯一一座真茅草屋顶的木造温泉小站。",
+        "雪落时推开候车室木拉门，炭火温暖与清冽雪风迎面撞在一起，时间仿佛慢回昭和年代。"
+      ],
+      "warm_shelter": {
+        "name": "汤野上温泉站 茅葺候车室地炉",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "月台内 0 米",
+        "description": "站内中央常年烧着真柴火地炉（囲炉裏），免费奉上热茶供候车旅人烘手烤暖；站外紧邻免费温泉足汤与古民家「駅カフェ」。",
+        "pitfall_warning": "只见线深山区间班次极疏且特大雪偶发延误，建议以会津若松为据点往返。"
+      },
+      "plan_b": {
+        "label": "強風運休 B 計画",
+        "condition": "只见线遇暴雪运休或班次衔接不上时",
+        "target_spot_id": "yukiguni-24",
+        "action_text": "乘新干线主干道北上「#24 岩手花卷大泽温泉」，稳妥直抵溪畔古风汤治场。"
+      },
+      "image": "./assets/spots/yukiguni-22.jpg",
+      "image_credit": "Wikimedia Commons (Tadami-Line-First-Bridge-Win)"
+    },
+    {
+      "id": "yukiguni-23",
+      "order": 23,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "山形藏王 · 树冰高原双缆车奇观",
+      "name_ja": "蔵王樹氷（地蔵山頂駅）",
+      "tategaki_title": "蔵王の樹氷、暖炉の山頂",
+      "positioning": "平替",
+      "replaces_hotspot": "山形山寺 1,015 级结冰陡石阶",
+      "coords": {
+        "lat": 38.1492,
+        "lng": 140.4363
+      },
+      "elevation_m": 1661,
+      "amedas_snow_id": "35361",
+      "amedas_weather_id": "35426",
+      "amedas_label": "山形山系・蔵王 (1661m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "山形站直通巴士 40 分钟 + 两段缆车零爬坡直抵地藏山顶",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "缆车站外短程雪台平坦，务必着极寒防风保暖靴",
+      "best_light_window": "09:30–12:30 晴日蓝天衬纯白雪怪 · 16:00 暮色雾岚",
+      "narrative": [
+        "冬天爬山形山寺一千多级结冰石阶既危险又消耗体力；不如坐两段宽幅缆车缓缓飞跃冷杉林海，零爬坡直抵海拔 1,661 米的藏王树冰高原。",
+        "西伯利亚强冷湿风在青森冷杉上层层裹冰，塑出造型千奇百怪的纯白「雪怪」群落，不滑雪的旅人也能从容站在云端观景。"
+      ],
+      "warm_shelter": {
+        "name": "レストラン山頂 / 山麓 音茶屋",
+        "category": "臨水原木珈琲",
+        "distance_label": "地藏山顶站室内直达",
+        "description": "山顶缆车站内配备温暖大炉火与热可可、山形热玉蒟蒻，隔着玻璃俯瞰漫山树冰群；下山后还可逛温泉街温馨木屋「音茶屋」。",
+        "pitfall_warning": "1月下旬至2月中下旬树冰最壮观；山顶白茫茫大风天气易零能见度，请先查山顶实时摄像头。"
+      },
+      "plan_b": {
+        "label": "強風白霧 B 計画",
+        "condition": "山顶暴风雪能见度为零或缆车暂停时",
+        "target_spot_id": "yukiguni-26",
+        "action_text": "乘山形—秋田新干线主干道北上全平路「#26 角馆桧木内川雪堤」。"
+      },
+      "image": "./assets/spots/yukiguni-23.jpg",
+      "image_credit": "Raita Futo from Tokyo, Japan (CC BY 2.0)"
+    },
+    {
+      "id": "yukiguni-24",
+      "order": 24,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "岩手花卷 · 大泽温泉丰泽川雪溪曲桥",
+      "name_ja": "花巻 大沢温泉（菊水舘・湯治屋）",
+      "tategaki_title": "豊沢の曲橋、湯治の雪灯",
+      "positioning": "平替",
+      "replaces_hotspot": "银山温泉夜间限流与一房难求",
+      "coords": {
+        "lat": 39.4231,
+        "lng": 141.0084
+      },
+      "elevation_m": 152,
+      "amedas_snow_id": "33576",
+      "amedas_weather_id": "33576",
+      "amedas_label": "花巻 (91m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "东北新干线新花卷站 / 花卷站乘接驳巴士直达门口",
+      "walkability": "flat_cleared",
+      "footwear_note": "庭院木桥除雪勤快、室内木廊宽敞连贯",
+      "best_light_window": "15:30–17:00 蓝调灯火映雪溪曲桥与茅葺屋顶",
+      "narrative": [
+        "比一房难求、夜间还要限流排队的银山温泉宽敞舒展十倍——这里是文学家宫泽贤治生前挚爱的溪谷汤治场。200 年历史的老木造汤治屋静立丰泽川畔，弯弯的木桥横跨在挂雪溪流之上。",
+        "黄昏暖光透出二楼纸拉窗，河水潺潺、温泉雾气袅袅，既保留了深沉的东北旧时光质感，又对日归泡汤散步极其友好。"
+      ],
+      "warm_shelter": {
+        "name": "大沢の湯 & 茅葺 菊水舘「茅」",
+        "category": "渓畔日帰秘湯",
+        "distance_label": "溪畔步行 0–1 分钟",
+        "description": "紧贴雪溪曲桥的半露天名汤「大沢の湯」日归开放；泡完暖透全身，可过桥进改修重开的 160 年茅葺「菊水舘」画廊或临河食事处「やはぎ」喝热茶。",
+        "pitfall_warning": "混浴大露天在晚上设有女性专用时段，纯日归客亦有独立男女内汤与露天汤池可选。"
+      },
+      "plan_b": {
+        "label": "秘境白湯 B 計画",
+        "condition": "想进一步深入山毛榉原始雪林泡硫磺汤时",
+        "target_spot_id": "yukiguni-25",
+        "action_text": "经新干线转田泽湖站进山前往「#25 乳头温泉乡妙乃汤」。"
+      },
+      "image": "./assets/spots/yukiguni-24.jpg",
+      "image_credit": "Wikipedia Commons · 大沢温泉"
+    },
+    {
+      "id": "yukiguni-25",
+      "order": 25,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "秋田田泽湖 · 乳头温泉乡雪林白汤",
+      "name_ja": "乳頭温泉郷（妙乃湯・鶴の湯）",
+      "tategaki_title": "乳白の湯霧、ブナの深雪",
+      "positioning": "平替",
+      "replaces_hotspot": "银山温泉喧闹街巷（东北秘汤王牌）",
+      "coords": {
+        "lat": 39.8051,
+        "lng": 140.7932
+      },
+      "elevation_m": 670,
+      "amedas_snow_id": "33421",
+      "amedas_weather_id": "32476",
+      "amedas_label": "駒ヶ岳山麓・乳頭",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "秋田新干线「田泽湖站」换乘羽后交通巴士约 50 分钟直达",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "积雪常逾两米，除雪主路外建议高筒防水防滑雪靴",
+      "best_light_window": "11:00–15:00 雪林天光映乳白泉池",
+      "narrative": [
+        "藏在秋田驹岳山毛榉原始森林深处的七座古风秘汤，冬天积雪常超过屋檐。乳白色硫磺热雾与两米高白雪在静林中交融，只听见先达川不冻瀑布哗啦作响。",
+        "不留宿也毫无压力，乘早班高原巴士上山泡一池雪见露天，便足够记住整个东北冬天。"
+      ],
+      "warm_shelter": {
+        "name": "妙乃湯（瀑布暖廊与金银汤）/ 鶴の湯",
+        "category": "渓畔日帰秘湯",
+        "distance_label": "巴士下车即达门口",
+        "description": "「妙乃湯」紧贴不冻雪瀑，木廊茶室审美极克制雅致，日归接待完善且提供午餐暖席；偏好茅草古长屋地炉氛围则选「鶴の湯」。",
+        "pitfall_warning": "各旅馆日归营业时段与周休不同（鶴の湯周一常休），出发前留意当天开放列表。"
+      },
+      "plan_b": {
+        "label": "高原暴雪 B 計画",
+        "condition": "乳头高原巴士遇特大暴雪停开时",
+        "target_spot_id": "yukiguni-26",
+        "action_text": "田泽湖新干线往前坐一站（14 分钟），直达全平路「#26 角馆武家雪堤」。"
+      },
+      "image": "./assets/spots/yukiguni-25.jpg",
+      "image_credit": "Wikimedia Commons (Tsurunoyu onsen rotenburo.JP)"
+    },
+    {
+      "id": "yukiguni-26",
+      "order": 26,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "秋田角馆 · 桧木内川雪堤与黑板塀",
+      "name_ja": "角館 武家屋敷通り・桧木内川堤",
+      "tategaki_title": "黒塀の積雪、桧木の白堤",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 39.6002,
+        "lng": 140.5614
+      },
+      "elevation_m": 65,
+      "amedas_snow_id": "32466",
+      "amedas_weather_id": "32466",
+      "amedas_label": "角館 (60m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "秋田新干线「角馆站」直达，出站全平路步行约 15 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "宽阔平地古巷与无障碍河堤步道，普通防水冬靴可走",
+      "best_light_window": "15:00–16:40 斜阳拉长黑木墙影与开阔雪河堤",
+      "narrative": [
+        "东北地区最舒展优雅、且抗暴雪停运能力最强的新干线平路雪景。漆黑木板墙与垂枝樱树干顶着厚厚白帽，几乎没有游人。",
+        "穿过武家古巷两步，便能走上视野豁然开朗的桧木内川雪堤——天光、白河滩与远山一览无余，正是让人忍不住想慢慢走上一下午的水岸。"
+      ],
+      "warm_shelter": {
+        "name": "安藤醸造 北浦本館 / 甘味茶房 唐土庵",
+        "category": "古刹熱茶湯豆腐",
+        "distance_label": "武家屋敷通旁步行 3 分钟",
+        "description": "百年红砖藏老铺与传统和果子暖室，在粗犷木梁暖厅里喝一杯温热发酵甘酒、尝烤米棒热汤暖透全身。",
+        "pitfall_warning": "冬季部分私人武家宅邸缩短下午开放至 16:00，建议上午至午后早段到访。"
+      },
+      "plan_b": {
+        "label": "秘湯延伸 B 計画",
+        "condition": "新干线沿线天候平稳、想加码雪见秘汤时",
+        "target_spot_id": "yukiguni-25",
+        "action_text": "秋田新干线坐一站至田泽湖站，转巴士 50 分钟进山泡「#25 乳头温泉乡」。"
+      },
+      "image": "./assets/spots/yukiguni-26.jpg",
+      "image_credit": "掬茶 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "yukiguni-27",
+      "order": 27,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "青森十和田 · 奥入濑冬季冰瀑与雪帽石",
+      "name_ja": "奥入瀬渓流（氷瀑と雪帽子）",
+      "tategaki_title": "蒼氷の瀑布、雪帽子の渓",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 40.5794,
+        "lng": 140.9762
+      },
+      "elevation_m": 295,
+      "amedas_snow_id": "31482",
+      "amedas_weather_id": "31586",
+      "amedas_label": "八甲田酸ヶ湯・奥入瀬",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "东北新干线七户十和田站 / 八户站乘冬季冰瀑观光巴士或接驳线定点停靠",
+      "walkability": "gentle_snow_path",
+      "footwear_note": "巴士沿平缓溪岸定点停靠，免长距离雪地跋涉",
+      "best_light_window": "10:00–14:30 严寒晴光透射淡蓝冰瀑",
+      "narrative": [
+        "秋天人声鼎沸的奥入濑，到了隆冬反而彻底静了下来。急流中央的每块青苔圆石都顶着厚实可爱的白雪帽，两侧垂直岩壁结出泛着微蓝光泽的巨大冰瀑。",
+        "搭乘冬季冰瀑专线沿着平缓溪谷短停漫赏，吹十来分钟寒风就回暖车厢，省力又震撼。"
+      ],
+      "warm_shelter": {
+        "name": "星野奥入濑溪流酒店 · 森林神话 Lounge",
+        "category": "臨水原木珈琲",
+        "distance_label": "溪流入口接驳直达",
+        "description": "在冈本太郎设计的巨大青铜暖炉雕塑下，隔着挑高全景玻璃幕墙喝热青森苹果茶，静看屋外白雪溪流缓缓淌过（亦有石ヶ戸休憩所可供短憩）。",
+        "pitfall_warning": "冬季普通路线巴士不入八甲田山道，务必提前预约七户十和田/八户东侧冰瀑巴士。"
+      },
+      "plan_b": {
+        "label": "鉄道炭火 B 計画",
+        "condition": "八甲田大雪封山或冰瀑团满员时",
+        "target_spot_id": "yukiguni-28",
+        "action_text": "转往青森西侧平地铁道线体验「#28 津轻铁道炭火暖炉列车」，风雨无阻。"
+      },
+      "image": "./assets/spots/yukiguni-27.jpg",
+      "image_credit": "あおもりくま,(Aomorikuma) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "yukiguni-28",
+      "order": 28,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "青森奥津轻 · 津轻铁道炭火暖炉列车",
+      "name_ja": "津軽鉄道 ストーブ列車・芦野公園",
+      "tategaki_title": "達磨の炭火、津軽の雪原",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 40.9142,
+        "lng": 140.4531
+      },
+      "elevation_m": 15,
+      "amedas_snow_id": "31296",
+      "amedas_weather_id": "31296",
+      "amedas_label": "五所川原・津軽",
+      "transit_tier": "rail_direct",
+      "transit_note": "JR 五所川原站同站跨月台即上津轻铁道暖炉列车",
+      "walkability": "flat_cleared",
+      "footwear_note": "全程坐车观雪 + 下站台平路进木屋驿舍，极度舒适",
+      "best_light_window": "12:00–15:30 暴风雪掠过车窗、车内炭火通红",
+      "narrative": [
+        "日本冬天最不可替代的浪漫：昭和老木框车厢正中央燃着通红的达摩铸铁炭炉，乘务员在炭火网上现烤咸香干鱿鱼、递上一杯微烫清酒，窗外则是白茫茫望不到边的津轻雪原。",
+        "外面风雪越急，车厢里的炭火微醺感反而越封神，终点芦野公园更是太宰治小说里的复古红屋顶旧驿舍。"
+      ],
+      "warm_shelter": {
+        "name": "车厢炭火炉 & 赤い屋根の喫茶店「駅舎」",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "车厢内 0 米 / 芦野公园站台直连",
+        "description": "炭炉车厢本身即暖屋；芦野公园旧木造站舍改建的红屋顶喫茶「駅舎」冬季照常营业，坐在砖炉旁喝热驿舍咖啡，看下一班列车破雪进站。",
+        "pitfall_warning": "「駅舎」逢周三休店；暖炉列车主要在 12 月至 3 月底特定班次运行，请提前核对当日加挂时刻。"
+      },
+      "plan_b": {
+        "label": "晴海鉄道 B 計画",
+        "condition": "若日本海侧风平浪静、晴空万里时",
+        "target_spot_id": "yukiguni-29",
+        "action_text": "回五所川原直接接续「#29 JR 五能线 Resort 白神号」紧贴海浪看雪岩。"
+      },
+      "image": "./assets/spots/yukiguni-28.jpg",
+      "image_credit": "TheoryJ (CC BY-SA 4.0)"
+    },
+    {
+      "id": "yukiguni-29",
+      "order": 29,
+      "corridor_id": "tohoku",
+      "corridor_no": "第四廊",
+      "corridor_name": "奥羽渓流・秘湯鉄道",
+      "name_zh": "秋田—青森 · JR五能线怒涛雪岩车窗",
+      "name_ja": "JR五能線 リゾートしらかみ（千畳敷）",
+      "tategaki_title": "日本海の涛、白神の車窓",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 40.7583,
+        "lng": 140.0621
+      },
+      "elevation_m": 12,
+      "amedas_snow_id": "31366",
+      "amedas_weather_id": "31366",
+      "amedas_label": "鰺ヶ沢・五能線海岸",
+      "transit_tier": "rail_direct",
+      "transit_note": "秋田或弘前 / 青森站直接乘全指定席观景列车",
+      "walkability": "flat_cleared",
+      "footwear_note": "全程宽幅观景列车坐赏，千叠敷雪滩停靠 15 分钟踩雪即返",
+      "best_light_window": "13:00–16:00 午后海面碎银与日落铅云",
+      "narrative": [
+        "铁轨紧贴着狂暴的日本海礁石海岸线与白神山地悬崖蜿蜒，仿佛悬浮在白色浪花之上。列车行至千叠敷海岸会专门停车 15 分钟，推门下车听巨浪拍击雪岩、吹透海风便立刻退回暖烘烘的木质车厢。",
+        "零体力消耗却收下百余公里最戏剧性的冬日海雪长卷。"
+      ],
+      "warm_shelter": {
+        "name": "Resort 白神号「橅」原木半包厢茶座",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "列车车厢内 0 米（移动暖屋）",
+        "description": "推荐优先选乘坐感最温润的「橅（山毛榉）」编组，原木隔断半包厢内设有吧台贩售热青森苹果汁，偶遇车内津轻三味线现场弹奏。",
+        "pitfall_warning": "冬季日本海强风（W >= 15m/s）偶发海岸段运休，出发前务必确认气象厅五阶预警。"
+      },
+      "plan_b": {
+        "label": "強風運休 B 計画",
+        "condition": "五能线海岸段因暴风浪停运时",
+        "target_spot_id": "yukiguni-28",
+        "action_text": "改走内陆奥羽本线经弘前转往「#28 津轻铁道炭火暖炉列车」，极少停运。"
+      },
+      "image": "./assets/spots/yukiguni-29.jpg",
+      "image_credit": "Wikipedia Commons · JR五能線"
+    },
+    {
+      "id": "yukiguni-30",
+      "order": 30,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "小樽近郊 · JR朝里无人雪海站与钱函",
+      "name_ja": "JR朝里駅・銭函海岸",
+      "tategaki_title": "海辺の無人駅、雪波の珈琲",
+      "positioning": "平替",
+      "replaces_hotspot": "小樽运河与堺町通旅游团主街",
+      "coords": {
+        "lat": 43.1412,
+        "lng": 141.1614
+      },
+      "elevation_m": 6,
+      "amedas_snow_id": "16091",
+      "amedas_weather_id": "16091",
+      "amedas_label": "小樽・朝里海岸",
+      "transit_tier": "rail_direct",
+      "transit_note": "札幌站乘 JR 函馆本线普通车 25–30 分钟一车直达",
+      "walkability": "flat_cleared",
+      "footwear_note": "下月台即紧贴海岸平路，无陡坡大巴",
+      "best_light_window": "13:30–16:00 午后铅蓝海浪与粉雪月台反差",
+      "narrative": [
+        "彻底绕开人声鼎沸的小樽运河主街，提前几站在无人小站「朝里」或邻站「钱函」推开车门，迎面就是紧贴铁道的纯白雪滩与铅灰色日本海浪。",
+        "零旅游大巴、零喧哗招牌，电车进站时卷起阵阵雪雾，像走进岩井俊二的冬日胶片里。"
+      ],
+      "warm_shelter": {
+        "name": "しろくまコーヒー (Shirokuma Coffee)",
+        "category": "臨水原木珈琲",
+        "distance_label": "钱函站出站正对面零距离",
+        "description": "冬季每日 09:00–16:30 照常营业。整面木窗零距离同时收下大海与白雪海滩，喝一杯深烘曼特宁热手冲配现烤芝士热狗法棍。",
+        "pitfall_warning": "朝里站为无人小站且站内无取暖室，拍完月台雪景建议立刻乘下一班车移步钱函站入店暖身。"
+      },
+      "plan_b": {
+        "label": "海岸強風 B 計画",
+        "condition": "函馆本线海岸段暴风雪限速或停运时",
+        "target_spot_id": "yukiguni-31",
+        "action_text": "退回札幌市内改乘地下铁直达「#31 中岛公园雪池与圆山森彦本店」。"
+      },
+      "image": "./assets/spots/yukiguni-30.jpg",
+      "image_credit": "Wikimedia Commons · JR Hakodate-Main-Line Zenibako S"
+    },
+    {
+      "id": "yukiguni-31",
+      "order": 31,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "札幌 · 中岛公园雪池 & 圆山静巷",
+      "name_ja": "中島公園（豊平館）・円山裏参道",
+      "tategaki_title": "豊平館の雪庭、裏参道の灯",
+      "positioning": "平替",
+      "replaces_hotspot": "札幌大通公园大喇叭喧闹雪祭",
+      "coords": {
+        "lat": 43.0543,
+        "lng": 141.3182
+      },
+      "elevation_m": 32,
+      "amedas_snow_id": "14163",
+      "amedas_weather_id": "14163",
+      "amedas_label": "札幌 (17m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "札幌地下铁南北线「中岛公园」+ 东西线「圆山公园」直达",
+      "walkability": "flat_cleared",
+      "footwear_note": "全程市内除雪平坦步道，地下铁风雨雪零停运",
+      "best_light_window": "15:00–16:45 湖蓝洋馆雪影与圆山木窗亮灯",
+      "narrative": [
+        "哪怕 JR 北海道全线遭遇特大暴雪停运，地下铁直达的中岛公园与圆山裏参道依然从容运转。中岛公园厚雪覆盖的不冻池塘旁，明治时代白墙群青边的木造洋馆「丰平馆」格外静美。",
+        "随后拐进圆山雪杉掩映的安静住宅巷，没有雪祭的大喇叭和霓虹冰雕，只有北海道冬日日常的温润松弛。"
+      ],
+      "warm_shelter": {
+        "name": "森彦 (MORIHICO. 本店)",
+        "category": "臨水原木珈琲",
+        "distance_label": "圆山公园站步行 4 分钟",
+        "description": "北海道独立咖啡精神图腾。踩着吱呀作响的昭和老木梯登上二楼，靠在挂着长冰柱的小木格窗边喝一杯法兰绒深烘热手冲。",
+        "pitfall_warning": "周末午后常需排队，建议挑平日或上午 10:00 开店前后到访；札幌背阴路面易结黑冰，注意小步慢走。"
+      },
+      "plan_b": {
+        "label": "雪林足湯 B 計画",
+        "condition": "天气晴稳想离开市区去山脚雪林放空时",
+        "target_spot_id": "yukiguni-32",
+        "action_text": "札幌站乘直达巴士 50 分钟赴「#32 定山溪山ノ風マチ」泡热足汤吃烘焙。"
+      },
+      "image": "./assets/spots/yukiguni-31.jpg",
+      "image_credit": "Wikipedia Commons · 豊平館"
+    },
+    {
+      "id": "yukiguni-32",
+      "order": 32,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "札幌近郊 · 定山溪「山ノ風マチ」雪林",
+      "name_ja": "定山渓 山ノ風マチ",
+      "tategaki_title": "雪林の湯町、焼きたての湯気",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 42.9691,
+        "lng": 141.1603
+      },
+      "elevation_m": 288,
+      "amedas_snow_id": "14191",
+      "amedas_weather_id": "14163",
+      "amedas_label": "定山渓小金湯 (231m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "札幌站乘直达巴士「河童 Liner / 定铁巴士」约 50 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "平缓雪林小屋聚落，日常防水防滑冬靴可走",
+      "best_light_window": "13:30–16:15 雪林斑驳暖光与足汤蒸气",
+      "narrative": [
+        "避开定山溪中心那些年代久远的大型团体温泉酒店，往西拐入原生雪林怀抱里的「山ノ風マチ」。几栋原木与白墙的现代小建筑疏朗排布，像一片刚刚从北国森林里长出来的慢聚落。",
+        "无需扛行李换酒店，从札幌轻装半日往返就能收下雪林、烘焙香与源泉热足汤。"
+      ],
+      "warm_shelter": {
+        "name": "エクスクラメーションベーカリー / 雨ノ日と雪ノ日",
+        "category": "渓畔日帰秘湯",
+        "distance_label": "聚落内步行 1 分钟",
+        "description": "「Exclamation Bakery」门口直接引入露天源泉热足汤，买只刚出炉的面包边泡脚边看雪林；隔壁「雨ノ日と雪ノ日」在下雪天还会贴心附赠暖汤。",
+        "pitfall_warning": "回程「河童 Liner」直达巴士建议提前预约座位，避开傍晚高峰排队。"
+      },
+      "plan_b": {
+        "label": "城内地下鉄 B 計画",
+        "condition": "遇强暴雪公路能见度极差时",
+        "target_spot_id": "yukiguni-31",
+        "action_text": "留守札幌市内地下铁直达「#31 中岛公园与圆山森彦本店」。"
+      },
+      "image": "./assets/spots/yukiguni-32.jpg",
+      "image_credit": "Wikipedia Commons · 定山渓月見橋"
+    },
+    {
+      "id": "yukiguni-33",
+      "order": 33,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "北海道东川町 · 大雪山麓慢城雪原工房",
+      "name_ja": "東川町（大雪山麓の雪原と木工カフェ）",
+      "tategaki_title": "大雪の白原、薪炉の木工房",
+      "positioning": "平替",
+      "replaces_hotspot": "美瑛网红树零下十度路边吹风抢拍",
+      "coords": {
+        "lat": 43.6705,
+        "lng": 142.5482
+      },
+      "elevation_m": 218,
+      "amedas_snow_id": "12501",
+      "amedas_weather_id": "12442",
+      "amedas_label": "東神楽・東川 (215m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "旭川站乘巴士 30 分钟直达镇区，往雪林工房段可短途打车 10 分钟",
+      "walkability": "flat_cleared",
+      "footwear_note": "开阔平缓的大雪山麓雪田与白桦林路，建议保暖高帮雪靴",
+      "best_light_window": "11:00–15:30 干爽粉雪与真木柴壁炉暖光",
+      "narrative": [
+        "全北海道最契合《小森林》原木自然美学的宝藏慢城。全町不铺自来水管道，家家户户直饮大雪山雪融地下水；平缓无边的白桦雪田里没有美瑛那种网红围栏与喧闹追车。",
+        "来自全日本的家具匠人与焙煎师聚居于此，让冬天吹过雪原的风都有一种安静笃定的生活气息。"
+      ],
+      "warm_shelter": {
+        "name": "北の住まい設計社 · NORD CAFE",
+        "category": "臨水原木珈琲",
+        "distance_label": "雪林工房区内零距离",
+        "description": "冬季 10:00–18:00 照常营业（周三休），红砖木梁老校舍改建的日本顶级原木家具工房。室内烧着真木柴壁炉，吃现烤天然酵母面包看窗外无垠白桦雪林。",
+        "pitfall_warning": "周三固定公休，且工房位于村镇边缘，建议提前约好返程旭川的出租车。"
+      },
+      "plan_b": {
+        "label": "空港近郊湖岸 B 計画",
+        "condition": "行程南返新千岁、想在落地/返程日加一段湖雪时",
+        "target_spot_id": "yukiguni-34",
+        "action_text": "接续机场直达巴士前往「#34 支笏湖不冻清湖雪岸」。"
+      },
+      "image": "./assets/spots/yukiguni-33.jpg",
+      "image_credit": "pakku (CC BY 3.0)"
+    },
+    {
+      "id": "yukiguni-34",
+      "order": 34,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "北海道千岁 · 支笏湖不冻清湖与朱桥",
+      "name_ja": "支笏湖（山線鉄橋と不凍湖岸）",
+      "tategaki_title": "不凍の蒼湖、朱橋の雪影",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 42.7702,
+        "lng": 141.4063
+      },
+      "elevation_m": 252,
+      "amedas_snow_id": "21187",
+      "amedas_weather_id": "14286",
+      "amedas_label": "支笏湖畔 (290m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "新千岁机场 / JR 千岁站乘巴士约 50 分钟直达湖岸全平路",
+      "walkability": "flat_cleared",
+      "footwear_note": "湖岸平缓木步道与朱桥，日常防水冬靴轻松走",
+      "best_light_window": "14:30–16:30 午后自然清湖与日落靛蓝时刻",
+      "narrative": [
+        "日本最北端的不冻火山湖，距离新千岁机场不到一小时车程，最适合作为落地首站或返程尾站。千岁川流出口湛蓝清澈见底，复古朱红色山线铁桥横跨覆雪湖岸，背景是静默的惠庭岳雪峰。",
+        "刻意避开喧嚣的人造彩色打光区，只留午后最纯粹的自然雪色与水波。"
+      ],
+      "warm_shelter": {
+        "name": "ペンネンノルデ / 鶴雅 水の謌 暖炉廊",
+        "category": "臨水原木珈琲",
+        "distance_label": "湖岸步道旁步行 2–4 分钟",
+        "description": "面向支笏湖的木屋喫茶「ペンネンノルデ」或「水の謌」烧着暖炉壁炉的甜品 Lounge，隔窗看苍蓝湖浪与岸边积雪。",
+        "pitfall_warning": "审美排雷：请避开夜间人造彩色打光冰涛会场，专注午后自然清湖与日落蓝调时段。"
+      },
+      "plan_b": {
+        "label": "城内珈琲 B 計画",
+        "condition": "湖畔风速过强吹雪时",
+        "target_spot_id": "yukiguni-31",
+        "action_text": "直接乘快速机场电车转赴札幌「#31 中岛公园与圆山森彦本店」。"
+      },
+      "image": "./assets/spots/yukiguni-34.jpg",
+      "image_credit": "Wikipedia Commons · 支笏湖・恵庭岳"
+    },
+    {
+      "id": "yukiguni-35",
+      "order": 35,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "道东弟子屈 · 屈斜路湖砂汤天鹅雪岸",
+      "name_ja": "屈斜路湖 砂湯（白鳥飛来地）",
+      "tategaki_title": "湯霧の白鳥、氷湖の朝陽",
+      "positioning": "孤品",
+      "replaces_hotspot": null,
+      "coords": {
+        "lat": 43.6354,
+        "lng": 144.3641
+      },
+      "elevation_m": 122,
+      "amedas_snow_id": "19021",
+      "amedas_weather_id": "19021",
+      "amedas_label": "弟子屈川湯 (158m)",
+      "transit_tier": "bus_shuttle",
+      "transit_note": "JR 钏网本线「摩周站」乘冬季观光巴士（Eco Passport 等）可达",
+      "walkability": "flat_cleared",
+      "footwear_note": "100% 平缓湖滩，脚下地热沙面甚至带着微温",
+      "best_light_window": "07:30–10:00 晨雾腾起与百只野生大天鹅栖息",
+      "narrative": [
+        "日本最大的破火山口湖在严冬冻结成一片纯白冰原，唯独砂汤沿岸地下不断涌出天然温泉，融开一道暖融融的碧蓝水湾。水雾蒸腾间，上百只西伯利亚野生大天鹅悠然游弋在雾凇雪山前。",
+        "连湖滩细沙一拨开都是温热的，平缓辽阔得像世界尽头的静谧诗篇。"
+      ],
+      "warm_shelter": {
+        "name": "砂湯レストハウス レタラチップ",
+        "category": "臨水原木珈琲",
+        "distance_label": "湖滩正对面 30 米",
+        "description": "坐在暖气大窗前直望冰封屈斜路湖面、藻琴山雪峰与水面白天鹅群，亦可短时进屋烘暖双手喝碗热汤。",
+        "pitfall_warning": "严寒早晨可达 -15°C 以下，相机电池须贴身保温；冬季食堂营业时段较短建议提前确认。"
+      },
+      "plan_b": {
+        "label": "釧網本線串聯 B 計画",
+        "condition": "看完天鹅想直奔鄂霍次克流冰海岸时",
+        "target_spot_id": "yukiguni-36",
+        "action_text": "回摩周站乘同条 JR 钏网本线北上，直抵终点海滨「#36 北滨站流冰驿舍」。"
+      },
+      "image": "./assets/spots/yukiguni-35.jpg",
+      "image_credit": "Wikimedia Commons · Lake kussharo sunayu with swan.j"
+    },
+    {
+      "id": "yukiguni-36",
+      "order": 36,
+      "corridor_id": "hokkaido",
+      "corridor_no": "第五廊",
+      "corridor_name": "蝦夷粉雪・流氷海",
+      "name_zh": "道东鄂霍次克 · JR北滨站流冰木造驿舍",
+      "name_ja": "JR釧網本線 北浜駅（流氷海岸）",
+      "tategaki_title": "流氷の浜辺、停車場の灯",
+      "positioning": "平替",
+      "replaces_hotspot": "网走破冰船码头嘈杂团客人潮",
+      "coords": {
+        "lat": 43.9581,
+        "lng": 144.3533
+      },
+      "elevation_m": 4,
+      "amedas_snow_id": "17341",
+      "amedas_weather_id": "17341",
+      "amedas_label": "網走・オホーツク (38m)",
+      "transit_tier": "rail_direct",
+      "transit_note": "JR 网走站乘钏网本线单节列车约 15 分钟即达",
+      "walkability": "flat_cleared",
+      "footwear_note": "下月台几步平路即是流冰海滩，无需挤码头",
+      "best_light_window": "15:00–16:40 流冰染上粉橘夕霞与木窗暖灯亮起",
+      "narrative": [
+        "全日本距离鄂霍次克海流冰最近的木造无人小站。彻底避开破冰船码头上喧哗的旅行团大巴，单节火车轻轻停在纯白海滩边，走下两级站台就能望见无边无际的漂浮流冰与知床连峰。",
+        "每年一月下旬至三月上旬为流冰接岸期；即便还未接岸，铅灰怒涛与雪原铁道也美得惊人。"
+      ],
+      "warm_shelter": {
+        "name": "喫茶 停車場（1936 年旧木造候车室）",
+        "category": "暖炉・暖艙乗物",
+        "distance_label": "北滨站候车室内 0 米",
+        "description": "由 1936 年的老木造候车室直接改建成的复古火车包厢西餐厅。坐在旧软座上喝一碗滚烫北海道扇贝奶油浓汤，老木窗外两米处就是漂浮流冰。",
+        "pitfall_warning": "流冰接岸日期随海风逐年浮动（多在 1月下旬–3月上旬），出发前请结合网走海氷情报确认。"
+      },
+      "plan_b": {
+        "label": "内陸天鵝湖 B 計画",
+        "condition": "流冰尚未接岸或遇海岸强风时",
+        "target_spot_id": "yukiguni-35",
+        "action_text": "乘同一条 JR 钏网本线向南进内陆，直达「#35 屈斜路湖砂汤天鹅雪岸」。"
+      },
+      "image": "./assets/spots/yukiguni-36.jpg",
+      "image_credit": "Wikimedia Commons · Kitahama-STA.jpg"
+    }
+  ]
+}

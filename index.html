@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="bluehour">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="雪国抄｜YUKIGUNI ATLAS：日本列岛雪见三十六景与雪国风土记，采用暮色蓝调与奉书雪纸双主题、五大地理雪廊等高线舆图、气象厅 AMeDAS 五阶雪况遥测与 300m 深冬暖屋支点。" />
+  <title>雪国抄｜YUKIGUNI ATLAS — 列島雪見三十六景</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230E1726'/%3E%3Crect x='5' y='5' width='22' height='22' rx='2' fill='%23B83A2D'/%3E%3Ctext x='16' y='21.5' font-size='15' font-family='serif' text-anchor='middle' fill='%23FDF8F2'%3E雪%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile paper grain & drifting powder snow canvas -->
+  <div class="paper-grain" aria-hidden="true"></div>
+  <canvas id="powderSnowCanvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== 1. TOP ARCHITECTURAL MASTHEAD ==================== -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand-wordmark" id="brandHomeBtn">
+          <span class="brand-kanji">雪国抄</span>
+          <span class="brand-en">YUKIGUNI ATLAS</span>
+        </a>
+        <span class="masthead-meta tabular" id="headerCoords">35.5244°N · 136.1983°E</span>
+      </div>
+
+      <div class="masthead-tools">
+        <span class="sync-status tabular" id="syncTicker">気象庁 AMeDAS 同期中…</span>
+        <button type="button" class="tool-btn" id="soundToggleBtn" aria-pressed="false" aria-label="开启或关闭雪踏围炉环境音">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span id="soundBtnLabel">雪踏・囲炉裏：静</span>
+        </button>
+        <button type="button" class="tool-btn" id="themeToggleBtn" aria-label="切换奉书雪纸昼模式或雪国蓝调夜模式">
+          晴雪・奉書紙
+        </button>
+        <button type="button" class="tool-btn tool-btn-accent" id="indexOpenBtn" aria-expanded="false" aria-controls="indexDrawer">
+          三十六景索引
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== 2. FIVE SNOW CORRIDORS RIBBON ==================== -->
+    <nav class="corridor-ribbon" role="tablist" aria-label="五大地理雪廊导航">
+      <div class="corridor-ribbon-inner" id="corridorTabs"></div>
+    </nav>
+  </header>
+
+  <!-- ==================== 3. MAIN CONCEPT C STAGE (35% : SPINE : 65%) ==================== -->
+  <main class="stage-wrap" id="top">
+    <!-- Mobile compact map collapse control -->
+    <div class="mobile-map-toggle-row">
+      <button type="button" class="tool-btn mobile-map-btn" id="mobileMapToggle" aria-expanded="false" aria-controls="mapCompassPanel">
+        展開雪廊地図・気象遥測
+      </button>
+      <span class="mobile-snow-pill tabular" id="mobileSnowQuick">0cm · 明朝雪化粧</span>
+    </div>
+
+    <div class="stage-grid">
+      <!-- LEFT 35%: SNOW CORRIDOR CARTOGRAPHY & LIVE JMA TELEMETRY -->
+      <aside class="panel-map" id="mapCompassPanel" aria-label="雪廊等高线舆图与气象厅实时遥测">
+        <div class="map-head">
+          <div class="map-head-title">
+            <span class="map-corridor-label" id="mapCorridorLabel">第一廊 · 古都淡雪</span>
+            <span class="map-rail-sub" id="mapRailLabel">JR湖西線・北陸本線・叡山電鉄</span>
+          </div>
+          <div class="map-zoom-toggle" role="group" aria-label="地图视角切换">
+            <button type="button" class="seg-btn active" id="zoomCorridorBtn" data-zoom="corridor">廊内拡大</button>
+            <button type="button" class="seg-btn" id="zoomAllBtn" data-zoom="all">列島全図</button>
+          </div>
+        </div>
+
+        <div class="map-canvas-frame">
+          <svg id="japanSnowSvg" class="japan-svg" viewBox="0 0 460 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="日本列岛雪廊与铁道分布图">
+            <defs>
+              <filter id="amberGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="3.2" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+              <linearGradient id="snowBeltGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="var(--accent-snow)" stop-opacity="0.26" />
+                <stop offset="100%" stop-color="var(--accent-snow)" stop-opacity="0.06" />
+              </linearGradient>
+            </defs>
+            <g id="svgGridLayer"></g>
+            <g id="svgLandLayer"></g>
+            <g id="svgSnowBeltLayer"></g>
+            <g id="svgRailLayer"></g>
+            <g id="svgNodesLayer"></g>
+          </svg>
+          <div class="map-legend">
+            <span><i class="lg-dot lg-peak"></i>新雪見頃</span>
+            <span><i class="lg-dot lg-clear"></i>晴雪銀界</span>
+            <span><i class="lg-dot lg-frost"></i>明朝雪化粧</span>
+            <span><i class="lg-dot lg-thin"></i>淡雪/警戒</span>
+          </div>
+        </div>
+
+        <!-- Station Selector Strip inside Current Corridor -->
+        <div class="station-strip" id="corridorStationStrip" role="tablist" aria-label="当前雪廊点位切换"></div>
+
+        <!-- Lower 32%: Live JMA AMeDAS Snow Telemetry -->
+        <section class="telemetry-deck" aria-label="气象厅实时积雪遥测">
+          <div class="telemetry-top">
+            <div class="snow-depth-readout tabular">
+              <span class="depth-main" id="telSnowCm">0</span>
+              <span class="depth-unit">cm</span>
+              <span class="depth-delta" id="telSnow24h">+0cm / 24h</span>
+            </div>
+            <span class="tier-indicator" id="telTierBadge">明朝・雪化粧予報</span>
+          </div>
+
+          <div class="telemetry-metrics tabular">
+            <div class="metric-cell">
+              <span class="metric-key">気温</span>
+              <span class="metric-val" id="telTemp">--°C</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-key">風速</span>
+              <span class="metric-val" id="telWind">-- m/s</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-key">標高</span>
+              <span class="metric-val" id="telElev">--m</span>
+            </div>
+            <div class="metric-cell metric-wide">
+              <span class="metric-key">AMeDAS 観測所</span>
+              <span class="metric-val" id="telStation">--</span>
+            </div>
+          </div>
+
+          <p class="telemetry-advice" id="telAdvice"></p>
+        </section>
+      </aside>
+
+      <!-- CENTER 52px: TATEGAKI CALLIGRAPHY SPINE -->
+      <aside class="tategaki-spine" aria-hidden="true">
+        <div class="spine-text-wrap">
+          <span class="spine-corridor" id="spineCorridor">第一廊 · 古都淡雪</span>
+          <span class="spine-title" id="spineTitle">鏡湖の雪、朝凪の岸</span>
+        </div>
+        <div class="hanko-seal">
+          <span>雪国</span>
+          <span>抄本</span>
+        </div>
+      </aside>
+
+      <!-- RIGHT 65%: WINDOW PLATE, NARRATIVE, 300M WARM SHELTER & PLAN-B -->
+      <article class="panel-editorial" id="editorialPanel" aria-live="polite">
+        <figure class="plate-frame">
+          <div class="plate-viewport">
+            <img id="spotHeroImg" src="./assets/spots/yukiguni-01.jpg" alt="滋贺湖北 · 余吴湖镜面雪岸" class="plate-image" />
+          </div>
+          <figcaption class="plate-caption">
+            <span id="spotPositioningNote" class="positioning-line"></span>
+            <span id="spotImageCredit" class="credit-line"></span>
+          </figcaption>
+        </figure>
+
+        <div class="editorial-body">
+          <!-- Left Narrative Column -->
+          <div class="narrative-col">
+            <h1 class="spot-title" id="spotTitle">滋贺湖北 · 余吴湖镜面雪岸</h1>
+            <p class="spot-title-ja" id="spotTitleJa">余呉湖（鏡湖の雪景）</p>
+            <div class="spot-prose" id="spotProse"></div>
+
+            <dl class="spot-logistics">
+              <div>
+                <dt>免自驾交通</dt>
+                <dd id="spotTransit"></dd>
+              </div>
+              <div>
+                <dt>路面与鞋履</dt>
+                <dd id="spotFootwear"></dd>
+              </div>
+              <div>
+                <dt>追光黄金窗</dt>
+                <dd id="spotLight" class="tabular"></dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right 300m Warm Shelter Column -->
+          <section class="warm-shelter-block" aria-label="窗边暖处三百米暖屋支点">
+            <div class="shelter-header">
+              <h2 class="shelter-heading">窓辺の暖処</h2>
+              <span class="shelter-meta tabular" id="shelterMeta">臨水原木珈琲 · 步行约 6 分钟</span>
+            </div>
+            <p class="shelter-name" id="shelterName">レストラン余呉湖（文右衛門）</p>
+            <p class="shelter-desc" id="shelterDesc"></p>
+            <div class="shelter-pitfall hidden" id="shelterPitfall" role="note"></div>
+          </section>
+        </div>
+
+        <!-- Footer Strip: Dual-Mode Plan-B Indicator & Rail Pager -->
+        <footer class="editorial-footer">
+          <button type="button" class="planb-strip" id="planBBtn">
+            <span class="planb-label" id="planBLabel">穿隧追雪 B 計画</span>
+            <span class="planb-text" id="planBText"></span>
+            <span class="planb-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <div class="rail-pager" aria-label="站次翻页">
+            <button type="button" class="pager-btn" id="prevSpotBtn" aria-label="上一站">← 前一站</button>
+            <span class="pager-count tabular" id="pagerCounter">01 / 36</span>
+            <button type="button" class="pager-btn" id="nextSpotBtn" aria-label="下一站">下一站 →</button>
+          </div>
+        </footer>
+      </article>
+    </div>
+  </main>
+
+  <!-- Mobile Sticky Bottom Thumb Bar -->
+  <div class="mobile-thumb-bar" aria-label="移动端快捷导航">
+    <button type="button" class="thumb-btn" id="mPrevBtn">← 上一站</button>
+    <button type="button" class="thumb-btn thumb-btn-warm" id="mPlanBBtn">B 計画切替</button>
+    <button type="button" class="thumb-btn" id="mNextBtn">下一站 →</button>
+  </div>
+
+  <!-- ==================== 4. SLIDE-OVER 36-SPOT INDEX DRAWER ==================== -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="index-drawer hidden" id="indexDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading">
+    <div class="drawer-head">
+      <div>
+        <h2 id="drawerHeading" class="drawer-title">索引・三十六景</h2>
+        <p class="drawer-sub tabular" id="drawerResultCount">命中 36 / 36 处平缓雪景</p>
+      </div>
+      <button type="button" class="tool-btn" id="indexCloseBtn" aria-label="关闭索引抽屉">关闭 ✕</button>
+    </div>
+
+    <div class="drawer-filters">
+      <input type="search" id="drawerSearch" class="drawer-search" placeholder="检索地名、暖屋、电车线或平替对象…" aria-label="检索雪景" />
+
+      <div class="toggle-group" role="group" aria-label="硬核冬日筛选">
+        <label class="switch-row">
+          <input type="checkbox" id="fltGoodSnow" />
+          <span>今日好雪在线（新雪 / 晴雪 / 明朝雪化粧）</span>
+        </label>
+        <label class="switch-row">
+          <input type="checkbox" id="fltRailDirect" />
+          <span>JR / 电车直达（免换乘乡村巴士）</span>
+        </label>
+        <label class="switch-row">
+          <input type="checkbox" id="fltFlatCleared" />
+          <span>100% 平缓除雪道（普通防水冬靴可走）</span>
+        </label>
+      </div>
+
+      <div class="shelter-filter-wrap">
+        <span class="shelter-filter-label">暖屋支点類型</span>
+        <div class="seg-group" id="fltShelterGroup" role="radiogroup" aria-label="筛选暖屋支点类型">
+          <button type="button" class="seg-btn active" data-shelter="all">全部</button>
+          <button type="button" class="seg-btn" data-shelter="臨水原木珈琲">臨水珈琲</button>
+          <button type="button" class="seg-btn" data-shelter="古刹熱茶湯豆腐">古刹熱茶</button>
+          <button type="button" class="seg-btn" data-shelter="渓畔日帰秘湯">渓畔秘湯</button>
+          <button type="button" class="seg-btn" data-shelter="暖炉・暖艙乗物">暖炉乗物</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-list" id="drawerSpotList"></div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

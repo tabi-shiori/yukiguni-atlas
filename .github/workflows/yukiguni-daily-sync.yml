@@ -1,0 +1,86 @@
+name: YUKIGUNI ATLAS - 4x Daily JMA AMeDAS Snow Patrol & Pages Deploy
+
+on:
+  schedule:
+    # 06:15, 11:15, 16:15, 22:15 JST off-minute self-healing windows
+    - cron: '15 21,2,7,13 * * *'
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "yukiguni-atlas-pages"
+  cancel-in-progress: false
+
+jobs:
+  patrol-and-bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout YUKIGUNI ATLAS Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run 36-Spot JMA AMeDAS Snow Telemetry Patrol
+        if: github.event_name != 'push'
+        run: |
+          python3 scripts/update_live_snow.py
+
+      - name: Commit Updated Live Snow Telemetry
+        if: github.event_name != 'push'
+        run: |
+          if [[ -n "$(git status --porcelain data/live-snow.json)" ]]; then
+            git config user.name "Yukiguni Atlas Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/live-snow.json
+            git commit -m "chore(snow): daily JMA AMeDAS 36-spot snow telemetry sync"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Assemble Static Cloud Bundle (_site)
+        run: |
+          rm -rf _site
+          mkdir -p _site/assets _site/data
+          cp index.html styles.css app.js _headers robots.txt _site/
+          cp -r assets/* _site/assets/
+          cp data/spots.json data/japan-map.json data/live-snow.json _site/data/
+          touch _site/.nojekyll
+
+      - name: Deploy to Cloudflare Pages (when CF Secrets configured)
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler pages project create yukiguni-atlas --production-branch=main || true
+          npx --yes wrangler pages deploy _site --project-name=yukiguni-atlas --branch=main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy-pages:
+    needs: patrol-and-bundle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy YUKIGUNI ATLAS to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
